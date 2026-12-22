@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thanksy Privacy Policy</title><style>
+  :root {
+    --paper: #f7f4fb;
+    --surface: #ffffff;
+    --ink: #1a0a3c;
+    --muted: #675e82;
+    --accent: #5538ee;
+    --accent-bright: #8a5cf0;
+    --line: #e4defa;
+    --good: #2f7a52;
+    --good-bg: #eaf4ee;
+    --shadow: 0 1px 2px rgba(26, 10, 60, 0.04), 0 8px 24px -12px rgba(26, 10, 60, 0.14);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #12081f;
+      --surface: #1c1030;
+      --ink: #ede8f9;
+      --muted: #a99bc9;
+      --accent: #b28cf7;
+      --accent-bright: #c9adfa;
+      --line: #33224f;
+      --good: #6fcf97;
+      --good-bg: rgba(111, 207, 151, 0.1);
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Karla", ui-sans-serif, system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: 700px; margin: 0 auto; padding: 64px 24px 120px; }
+
+  .brand { display: flex; align-items: center; gap: 10px; margin-bottom: 40px; }
+  .brand-dot { width: 12px; height: 12px; border-radius: 4px; background: linear-gradient(135deg, var(--accent-bright), var(--accent)); flex: none; }
+  .brand-name { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+
+  h1 {
+    font-family: "Fraunces", ui-serif, Georgia, serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: clamp(2.1rem, 4.4vw, 2.85rem);
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+    margin: 0 0 20px;
+  }
+
+  .meta {
+    display: flex; flex-wrap: wrap; gap: 6px 20px;
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 12.5px; color: var(--muted);
+    padding-bottom: 32px; margin-bottom: 40px;
+    border-bottom: 1px solid var(--line);
+  }
+  .meta span b { color: var(--ink); font-weight: 600; }
+
+  .lede { font-size: 1.08rem; color: var(--muted); max-width: 56ch; margin: 0 0 48px; }
+  .lede strong { color: var(--ink); font-weight: 600; }
+
+  section { margin-bottom: 44px; }
+  .section-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 16px; }
+  .section-num { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 13px; font-weight: 600; color: var(--accent); flex: none; }
+
+  h2 {
+    font-family: "Fraunces", ui-serif, Georgia, serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 1.4rem;
+    letter-spacing: -0.005em;
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  section p, section li { max-width: 62ch; color: var(--ink); }
+  section p { margin: 0 0 14px; }
+  section a { color: var(--accent); text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent); text-underline-offset: 2px; }
+  section a:hover { text-decoration-color: var(--accent); }
+
+  .table-wrap { overflow-x: auto; }
+  table {
+    width: 100%; border-collapse: collapse; background: var(--surface);
+    border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+    box-shadow: var(--shadow); margin-top: 6px;
+  }
+  thead th {
+    text-align: left; font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--muted); padding: 14px 18px; border-bottom: 1px solid var(--line);
+  }
+  tbody td { padding: 14px 18px; border-bottom: 1px solid var(--line); font-size: 15px; vertical-align: top; }
+  tbody tr:last-child td { border-bottom: none; }
+
+  .status {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 13px; font-weight: 600; color: var(--good); background: var(--good-bg);
+    padding: 4px 10px 4px 8px; border-radius: 999px; white-space: nowrap;
+  }
+  .status svg { flex: none; }
+
+  ul.plain { margin: 0; padding: 0; list-style: none; }
+  ul.plain li { position: relative; padding-left: 20px; margin-bottom: 10px; }
+  ul.plain li::before {
+    content: ""; position: absolute; left: 0; top: 0.65em;
+    width: 6px; height: 6px; border-radius: 2px; background: var(--accent);
+  }
+
+  .contact-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    padding: 22px 24px; box-shadow: var(--shadow);
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  }
+  .contact-card .label { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+  .contact-card a { font-family: "Fraunces", ui-serif, Georgia, serif; font-weight: 600; font-size: 1.15rem; color: var(--ink); text-decoration: none; }
+  .contact-card a:hover { color: var(--accent); }
+
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+
+  @media (max-width: 520px) {
+    .wrap { padding: 44px 18px 90px; }
+    .contact-card { flex-direction: column; align-items: flex-start; }
+  }
+</style></head>
+<body><main class="wrap"><div class="brand"><div class="brand-dot"></div><div class="brand-name">Thanksy · EmRich Digital</div></div>
+<h1>Thanksy Privacy Policy</h1><div class="meta"><span>Effective <b>22 December 2026</b></span><span>Applies to <b>iPhone and iPad</b></span></div>
+<p class="lede"><strong>The short version:</strong> Thanksy keeps your gift records on your device. There is no account, no developer-operated database, no advertising or analytics, and thank-you wording is generated offline.</p>
+<section><h2>Information you enter</h2><p>Thanksy stores recipient and gift giver names, optional giver email addresses, occasion names and dates, gift details, reactions, notes, photos, draft thank-you messages, signatures and thank-you status. This information is used to organise gifts and create personalised thank-you messages. It is stored locally in the app, not sent to Emily Hughes or EmRich Digital. You choose what to enter, including information about family members.</p></section>
+<section><h2>Camera, photos and notifications</h2><p>Camera access and selected photo library images are used to attach pictures to gifts. Thanksy does not scan your photo library. Optional reminders use Apple’s local notifications; you can change permissions in your device settings.</p></section>
+<section><h2>Thank-you messages and sharing</h2><p>Thank-you text is generated on-device using built-in wording, not an external AI service. When you choose to compose an email, copy text or share via the system share sheet, the selected content is passed to the email or sharing service you choose. Its own privacy policy applies. Thanksy does not automatically send messages.</p></section>
+<section><h2>Storage, backups and deletion</h2><p>Your records remain on your device until you delete them. You can edit or delete individual records where supported, or open Thanksy Settings and select Erase all Thanksy data to remove all saved gifts, profiles, drafts and associated photos. Device backups may retain copies according to your Apple and device backup settings. Deleting Thanksy removes its local app data, subject to those backup settings.</p></section>
+<section><h2>Tracking and payments</h2><p>Thanksy has no advertising, third-party analytics, tracking, developer-operated account system or in-app purchase system. The App Store handles the purchase of the app; Apple’s own privacy policy applies to that transaction. We do not receive your payment details from Thanksy.</p></section>
+<section><h2>Support and privacy questions</h2><p>Thanksy is developed by Emily Hughes (EmRich Digital). If you contact support, we receive the information you choose to provide and use it to respond to your request. Please avoid sending unnecessary private gift records or photos. Contact us if you have questions about your information or wish to request access to, correction or deletion of information you have sent us.</p><p><a href="mailto:esianhughes0194@gmail.com">esianhughes0194@gmail.com</a> · <a href="../support/">App support</a></p></section>
+<footer>© 2026 Emily Hughes · <a href="../">All app privacy policies</a></footer></main></body></html>
